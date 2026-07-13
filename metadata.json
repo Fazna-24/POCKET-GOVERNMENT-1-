@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Government",
+  "description": "AI-powered Government Scheme and Job Recommendation Hub featuring targeted profiles matching, exams notifications, smart applicant profiles tracking, and a comprehensive analytics CRM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

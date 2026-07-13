@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  # MongoDB Database Store (used by the Node.js server.ts backend)
+  mongodb:
+    image: mongo:6.0
+    container_name: gov-mongo-db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    restart: always
+
+  # Public Website Frontend SPA (served by Nginx from built dist/)
+  public-website:
+    image: nginx:alpine
+    container_name: gov-public-web
+    ports:
+      - "3001:80"
+    volumes:
+      - ./dist:/usr/share/nginx/html
+    restart: always
+
+volumes:
+  mongo-data:
